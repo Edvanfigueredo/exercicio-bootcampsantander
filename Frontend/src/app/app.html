@@ -1,0 +1,27 @@
+<div class="container">
+
+<h1>Conta Bancária</h1>
+
+<input
+type="number"
+[(ngModel)]="valor">
+
+<button (click)="depositar()">
+Depositar
+</button>
+
+<button (click)="sacar()">
+Sacar
+</button>
+
+<button (click)="pagarBoleto()">
+Pagar Boleto
+</button>
+
+<button (click)="consultarSaldo()">
+Consultar Saldo
+</button>
+
+<h2>Saldo: R$ {{saldo}}</h2>
+
+</div>
